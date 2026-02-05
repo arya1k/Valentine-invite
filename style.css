@@ -59,3 +59,19 @@ button {
         opacity: 0;
     }
 }
+
+#message {
+    margin-top: 30px;
+    font-size: 22px;
+    color: #ff4d6d;
+    font-weight: bold;
+    position: relative;
+    z-index: 5;
+}
+
+#yesBtn {
+    transition: transform 0.3s ease;
+    transform-origin: center;
+    z-index: 2;
+}
+
